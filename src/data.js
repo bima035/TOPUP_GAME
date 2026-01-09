@@ -3,7 +3,7 @@ export const GAMES = [
         id: 'mlbb',
         name: 'Mobile Legends',
         publisher: 'Moonton',
-        image: '/assets/mlbb-banner.png',
+        image: 'assets/mlbb-banner.png',
         bg: 'linear-gradient(135deg, #00f2ff22, #7d26ff22)',
         products: [
             { id: 'ml1', name: '86 Diamonds', price: 'Rp 20.000' },
@@ -16,7 +16,7 @@ export const GAMES = [
         id: 'ff',
         name: 'Free Fire',
         publisher: 'Garena',
-        image: '/assets/ff-card.png',
+        image: 'assets/ff-card.png',
         bg: 'linear-gradient(135deg, #ff4d0022, #ffb70022)',
         products: [
             { id: 'ff1', name: '70 Diamonds', price: 'Rp 10.000' },
@@ -29,7 +29,7 @@ export const GAMES = [
         id: 'genshin',
         name: 'Genshin Impact',
         publisher: 'HoYoverse',
-        image: '/assets/genshin-card.png',
+        image: 'assets/genshin-card.png',
         bg: 'linear-gradient(135deg, #00d2ff22, #3a7bd522)',
         products: [
             { id: 'gi1', name: '60 Genesis Crystals', price: 'Rp 16.000' },
@@ -42,7 +42,7 @@ export const GAMES = [
         id: 'pubg',
         name: 'PUBG Mobile',
         publisher: 'Tencent Games',
-        image: '/assets/pubg-card.png',
+        image: 'assets/pubg-card.png',
         bg: 'linear-gradient(135deg, #ff990022, #33333322)',
         products: [
             { id: 'pb1', name: '60 Unknown Cash', price: 'Rp 14.500' },

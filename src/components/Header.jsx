@@ -5,7 +5,7 @@ const Header = ({ onNavigate }) => {
     return (
         <header className="glass" style={{ margin: '1rem', padding: '1rem 2rem', position: 'sticky', top: '1rem', zIndex: 100, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', cursor: 'pointer' }} onClick={() => onNavigate('home')}>
-                <img src="/assets/logo.png" alt="BIMZ STORE Logo" style={{ width: '40px', height: '40px', borderRadius: '8px', objectFit: 'cover' }} />
+                <img src="assets/logo.png" alt="BIMZ STORE Logo" style={{ width: '40px', height: '40px', borderRadius: '8px', objectFit: 'cover' }} />
                 <h1 style={{ fontSize: '1.25rem', fontWeight: 700, letterSpacing: '1px' }}>
                     BIMZ<span className="gradient-text"> STORE</span>
                 </h1>

@@ -7,7 +7,7 @@ const Footer = () => {
             <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '4rem', marginBottom: '4rem' }}>
                 <div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1.5rem' }}>
-                        <img src="/assets/logo.png" alt="BIMZ STORE Logo" style={{ width: '32px', height: '32px', borderRadius: '6px' }} />
+                        <img src="assets/logo.png" alt="BIMZ STORE Logo" style={{ width: '32px', height: '32px', borderRadius: '6px' }} />
                         <h3 style={{ fontSize: '1.25rem', fontWeight: 700 }}>
                             BIMZ<span className="gradient-text"> STORE</span>
                         </h3>
